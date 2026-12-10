@@ -1,0 +1,51 @@
+---
+title: "Importing"
+description: "Bring in a workflow or repository. Agentday strips the secrets, maps every step, and drafts the documentation."
+sidebarTitle: "Overview"
+---
+
+Agentday builds a system map from your export file. The original file is never stored, and secrets never reach the database.
+
+<Note>
+  Agentday never connects to your n8n, Make, or Zapier account. You export a file and upload it. There is nothing to authorize and nothing to revoke later.
+</Note>
+
+## Supported sources
+
+<CardGroup cols={2}>
+  <Card title="n8n" icon="circle-nodes" href="/importing/n8n">
+    Import a workflow `.json` file. AI agents, sticky notes, and all branches included.
+  </Card>
+
+  <Card title="Make" icon="diagram-project" href="/importing/make">
+    Import a Scenario Blueprint. Routers and every route labelled.
+  </Card>
+
+  <Card title="Zapier" icon="bolt" href="/importing/zapier">
+    Import one Zap or pick from an account export.
+  </Card>
+
+  <Card title="GitHub and GitLab" icon="code-branch" href="/importing/github-gitlab">
+    Repository import is in development.
+  </Card>
+</CardGroup>
+
+## What is kept and what is dropped
+
+Every import goes through the same sanitiser, whichever tool it comes from. It copies an allowlist of fields, so anything it does not recognise is dropped by default.
+
+**Kept, to draw the map**
+
+- Step names and types
+- How steps connect, including branches
+- The app each step uses
+- Short allowlisted details such as an operation name or branch condition
+- Notes you left in the workflow
+- AI prompts (kept privately, with secrets replaced)
+
+**Never stored**
+
+- API keys, tokens, and credentials
+- Request headers and any setting not on the allowlist
+- Webhook URLs and other endpoint addresses
+- The original export file

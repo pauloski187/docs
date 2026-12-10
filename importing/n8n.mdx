@@ -1,0 +1,28 @@
+---
+title: "Import from n8n"
+description: "Export a workflow from n8n and upload it to Agentday."
+---
+
+<Steps>
+  <Step title="Open the workflow in n8n">
+    Navigate to the workflow you want to map.
+  </Step>
+  <Step title="Download the workflow">
+    Open the **⋯** menu in the top-right corner and choose **Download**. You receive a `.json` file.
+  </Step>
+  <Step title="Upload to Agentday">
+    Drop the `.json` file into Agentday, or paste its contents directly. Agentday shows the map before anything is saved.
+  </Step>
+</Steps>
+
+<Tip>
+  Sticky notes and step notes from n8n are kept as context when building the map. A well-annotated workflow produces a better AI draft. Never put a secret in a note.
+</Tip>
+
+## What Agentday maps from n8n
+
+- Every node and how it connects
+- If and Switch branches, labelled with their conditions
+- AI agent nodes: model, tools, and memory
+- Sticky notes and step notes kept as context
+- Credentials and API keys stripped before anything is saved

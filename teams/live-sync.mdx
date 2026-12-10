@@ -1,0 +1,49 @@
+---
+title: "Live Sync"
+description: "Keep system maps automatically in sync with GitHub, GitLab, n8n, and Make as your builds evolve."
+---
+
+<Info>
+  Live Sync is in development and will be available on Team Pro and Agency plans when launched.
+</Info>
+
+## How it will work
+
+Live Sync connects Agentday to your source repositories and workflow tools. When a push or workflow change is detected, a new version of the system map arrives as a draft you approve before anyone else sees it.
+
+You stay in control: nothing is published to viewers until you confirm the update.
+
+**Supported sources (at launch):**
+
+- GitHub repositories
+- GitLab repositories
+- n8n workflows
+- Make scenarios
+
+**Zapier** does not support push webhooks, so Zapier projects will use 1-click version updates instead of automatic sync.
+
+## Agency: Visual Version Diffs
+
+<Info>
+  Visual Version Diffs are part of the Agency plan and will launch alongside Live Sync.
+</Info>
+
+When a new version arrives, the canvas highlights what changed between versions:
+
+- **Added** nodes (green)
+- **Modified** nodes (yellow)
+- **Removed** nodes (red)
+
+Senior engineers can pinpoint breaking changes in seconds without digging through raw JSON or git commits.
+
+## Agency: Slack Change Notifications
+
+<Info>
+  Slack change notifications are part of the Agency plan and will launch alongside Live Sync.
+</Info>
+
+When a new version is pushed via Live Sync, Agentday fires a Slack notification to your designated channel with:
+
+- A one-sentence plain-English changelog summary
+- The updated Reliability and Security Audit score
+- A direct **View Visual Diff** link

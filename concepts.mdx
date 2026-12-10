@@ -1,0 +1,66 @@
+---
+title: "Key Concepts"
+description: "Core terms you need to know when using Agentday."
+---
+
+<AccordionGroup>
+  <Accordion title="System map">
+    The interactive visual canvas Agentday builds from your import. Shows every step, connection, and branch. Zoomable, pannable, and selectable.
+  </Accordion>
+
+  <Accordion title="Node">
+    One step in a workflow or one component in a repository. Selecting a node opens the Node Inspector with details, an AI summary, and any audit flags.
+  </Accordion>
+
+  <Accordion title="Business view">
+    A plain-language version of the map. Aimed at clients and stakeholders. Folds away pure plumbing steps. Good for walkthroughs and handoffs.
+  </Accordion>
+
+  <Accordion title="Technical view">
+    The full map with original node names and types, exactly as imported. Use this for debugging or when you need to see every detail.
+  </Accordion>
+
+  <Accordion title="AI draft">
+    An AI-generated set of summaries and documentation for a project. One draft covers the whole project. One credit per draft. The draft is private until you accept each part.
+  </Accordion>
+
+  <Accordion title="AI credit">
+    A unit consumed when you generate an AI draft. Free plan: 10 credits to start, then 5 per month. Team Pro and Agency: unlimited.
+  </Accordion>
+
+  <Accordion title={"Reliability & Security Audit"}>
+    A deterministic (zero-LLM) scorecard that checks the system graph against five engineering rules. No language model is involved: findings are always grounded in the actual graph.
+  </Accordion>
+
+  <Accordion title="Zero-credential stripping">
+    The process that removes API keys, tokens, credentials, request headers, and webhook URLs from your import file before anything is saved. Keys found inside AI prompts are also replaced.
+  </Accordion>
+
+  <Accordion title="Zero-code-retention">
+    For GitHub and GitLab imports, raw source code is discarded after the system graph is extracted. Only the architecture map is stored, not your code.
+  </Accordion>
+
+  <Accordion title="Runbook">
+    The Documentation tab on a project. Contains what triggers the workflow, how it runs step by step, the tools it connects to, and the notes you add.
+  </Accordion>
+
+  <Accordion title="Copy for AI Agent">
+    Copies a compact system-memory summary of the project to your clipboard. Paste it into Claude Code, Cursor, or any AI assistant so it understands the full build without you re-explaining it.
+  </Accordion>
+
+  <Accordion title="Live Sync">
+    Automatic synchronization that keeps the diagram current when the source repo or workflow changes. Arriving changes are staged as a draft you approve before anyone else sees them.
+
+    <Info>
+      Live Sync is in development and available on Team Pro and Agency plans when launched.
+    </Info>
+  </Accordion>
+
+  <Accordion title="Builder seat">
+    A paid seat for someone who imports, edits, or manages projects. Viewers never need a seat.
+  </Accordion>
+
+  <Accordion title="Free viewer">
+    Anyone who views and queries projects without needing a paid seat. Unlimited free viewers on all plans.
+  </Accordion>
+</AccordionGroup>

@@ -1,0 +1,52 @@
+---
+title: "Audit Rules"
+description: "The five deterministic engineering rules Agentday checks against your system graph."
+---
+
+The audit engine checks every imported system against these five rules. Findings are deterministic: the same graph always produces the same result.
+
+<AccordionGroup>
+  <Accordion title="REL-001 — Unhandled External Calls (Medium)">
+    **What it flags:** External service calls with no error handler on the failure path.
+
+    **Why it matters:** If the external service goes down or returns an unexpected response, the workflow stops silently. No alert fires and no data is captured about the failure.
+
+    **Fix:** Add an error branch after every external call that could fail. The branch should at minimum alert and log; a retry step is better.
+  </Accordion>
+
+  <Accordion title="SEC-001 — Unauthenticated Webhook Trigger (High)">
+    **What it flags:** A webhook trigger with no authentication check on the incoming request.
+
+    **Why it matters:** Anyone who discovers the webhook URL can fire the workflow. This is a common vector for accidental or malicious triggering.
+
+    **Fix:** Add signature verification or a secret header check at the trigger before the workflow does any real work.
+  </Accordion>
+
+  <Accordion title="REL-002 — Alert-Only Error Handling (Low)">
+    **What it flags:** Error branches that only send a Slack or email alert and take no recovery action.
+
+    **Why it matters:** An alert tells you something failed but does nothing to recover data or retry the operation. Alert-only handling is better than nothing, but leaves the system in a broken state.
+
+    **Fix:** Add a retry step or a compensating action before the alert, so the system either recovers or logs enough context to do so manually.
+  </Accordion>
+
+  <Accordion title="DAT-001 — Duplicate-Write Risk (Medium)">
+    **What it flags:** A write operation that could execute more than once without an idempotency check, risking duplicate records.
+
+    **Why it matters:** Webhooks and triggers can fire more than once. Without a deduplication check, a database write or CRM update can create duplicate entries.
+
+    **Fix:** Add a deduplication step before the write, or switch to an upsert operation that is safe to run multiple times.
+  </Accordion>
+
+  <Accordion title="GOV-001 — Unbounded Loop / AI Spend (High)">
+    **What it flags:** A loop or AI agent call with no iteration limit or token cap.
+
+    **Why it matters:** An unbounded loop can run indefinitely. An uncapped AI step can burn through API credits in a single trigger event. Both can cause runaway costs.
+
+    **Fix:** Set a maximum iteration count on loops and add a spend guard or token limit on AI steps.
+  </Accordion>
+</AccordionGroup>
+
+<Note>
+  GitHub and GitLab audit findings include the exact file path and line number. Use [Copy Fix for AI Agent](/audits/copy-fix-for-ai-agent) to send the Rule ID, file reference, and fix instructions directly to Cursor, Claude Code, or Windsurf.
+</Note>

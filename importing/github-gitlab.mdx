@@ -1,0 +1,42 @@
+---
+title: "GitHub and GitLab"
+description: "Repository import for GitHub and GitLab is in development."
+---
+
+<Info>
+  GitHub and GitLab import is in development and not yet available. When it launches, it will let you map a repository the same way you map a workflow.
+</Info>
+
+## What it will do
+
+GitHub and GitLab import will extract the architecture from a repository without storing any raw source code. The result is an interactive system map on the same canvas as your workflow maps.
+
+**What will be extracted:**
+
+- Webhook endpoints and triggers
+- AI and LLM pipeline calls
+- Database connections
+- External API integrations
+- Service boundaries and conditional routing
+
+**What will not be stored:**
+
+- Raw source code (discarded after graph extraction)
+- API keys, tokens, and credentials
+- The original repository files
+
+<Note>
+  GitHub and GitLab maps will be scoped to architectural boundaries, not raw file lists. A 200-file repository will produce a clean map, not a 200-node spaghetti diagram.
+</Note>
+
+## Combined system maps
+
+GitHub and GitLab import will also enable multi-source system stitching on the Agency plan: combine a code repository and an n8n or Make workflow into one unified architecture map with a single audit score and runbook.
+
+## What unlocks with GitHub and GitLab
+
+- **Full Deterministic Audit Scorecard with file and line references.** The five audit rules (REL-001, SEC-001, REL-002, DAT-001, GOV-001) will trace findings to exact file and line numbers.
+- **Copy Fix for AI Agent.** One click copies the Rule ID, file path, line number, and fix instructions into Cursor, Claude Code, or Windsurf.
+- **Live Sync.** A GitHub or GitLab webhook keeps the diagram current on every push, staging a draft you approve before anyone sees it.
+
+Follow the [changelog](https://agentday.app/changelog) for the launch announcement.

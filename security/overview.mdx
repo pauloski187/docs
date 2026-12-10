@@ -1,0 +1,38 @@
+---
+title: "Security"
+description: "How Agentday handles your workflow files, credentials, and AI drafts safely."
+---
+
+Agentday is built so you can show how a system works to anyone without handing over what makes it dangerous.
+
+## What happens on import
+
+1. **Your file goes to the Agentday server, not a third party.** It is checked for a valid format and against your plan's size and step limits.
+2. **A sanitiser copies an allowlist.** Only safe fields survive: step names and types, connections, app names, branch conditions, AI prompts with secrets replaced, and notes you left in the workflow. Anything not on the allowlist is dropped by default.
+3. **Secrets are stripped.** Credentials, API keys, tokens, request headers, and webhook URLs are never saved. Keys found inside AI prompts are also replaced before a prompt is kept.
+4. **Only the map is stored.** The original file is not kept. What you see in Agentday is the sanitised map.
+
+<Note>
+  The sanitiser is tested against workflows seeded with fake keys, URLs, and prompt text. The test suite fails if any of it reaches a diagram or published page.
+</Note>
+
+## Read-only by design
+
+Agentday never executes a workflow, fetches a URL found in a file, or connects to the accounts the workflow came from. Import is one-way.
+
+## Who can see what
+
+- New projects start as private drafts, visible only to you
+- Runbook notes stay private until you choose to share each one
+- Access is enforced at the database level with row-level security, not only in the application layer
+- A private project and a non-existent project look identical to anyone else, so private pages cannot be discovered by guessing their address
+
+## AI drafts
+
+The AI provider receives only the sanitised map and your project details. Credentials and the original file are never sent.
+
+Before you see a draft, it is checked for apps the workflow does not use, stray links, and claims your project does not support. A failed draft does not use a credit. Drafts that pass still wait for your approval before anyone sees them.
+
+## Reporting a vulnerability
+
+If you believe you have found a security issue, report it privately to [hello@agentday.app](mailto:hello@agentday.app). Give a reasonable chance to investigate before disclosing publicly.

@@ -1,0 +1,41 @@
+---
+title: "Node Inspector"
+description: "Select any step on the map to open the Node Inspector and see its details, AI summary, audit flags, and builder notes."
+---
+
+Select any step on the system map to open the Node Inspector panel. It shows everything Agentday knows about that step.
+
+## What the inspector shows
+
+**Step details**
+
+- The step name and node type
+- The app or service it connects to
+- What it sends to and receives from (SENDS TO section)
+
+**AI summary**
+
+- A plain-English explanation of what the step does
+- Visible after you generate and accept an AI draft
+
+## Audit Flag Card
+
+The Audit Flag Card appears directly below the AI summary when the step has a finding from the [Reliability and Security Audit](/audits/overview).
+
+Each flag shows:
+
+- **Rule ID and title** (for example, SEC-001 Unauthenticated Webhook Trigger)
+- **Severity badge**: High, Medium, or Low
+- **Reason**: a one-sentence explanation of the problem
+- **Fix suggestion**: the deterministic remediation for that rule
+
+For GitHub and GitLab steps that include a file and line reference, a **Copy Fix for AI Agent** button is shown. One click copies the Rule ID, file path, line number, and fix instructions to your clipboard, ready to paste into Cursor, Claude Code, or Windsurf.
+
+## Builder Notes
+
+Builder Notes appear below the SENDS TO section when notes exist for that step.
+
+- **Shared Notes** (marked SHARED): visible to all viewers of the project
+- **Private Technical Notes** (marked PRIVATE): visible only to authenticated workspace members and owners. Never shown on public pages or external shared views.
+
+The Builder Notes block is hidden completely when no notes exist for that step.

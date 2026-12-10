@@ -1,0 +1,40 @@
+---
+title: "Reliability & Security Audits"
+description: "A deterministic, zero-LLM scorecard that checks your system graph against five engineering rules."
+sidebarTitle: "Overview"
+---
+
+The Reliability and Security Audit Scorecard evaluates your system map against five deterministic engineering rules. No language model is involved: every finding is grounded in the actual graph, never inferred or hallucinated.
+
+## How it works
+
+When you import a workflow, Agentday runs the audit engine against the normalised system graph. The engine checks for structural patterns that signal production risk, such as an unhandled external call or an unauthenticated webhook trigger.
+
+Each finding includes:
+
+- The Rule ID and title
+- A severity: High, Medium, or Low
+- A one-sentence explanation grounded in the graph
+- A deterministic fix suggestion
+
+## Provenance
+
+Findings are marked with one of three provenance levels:
+
+- **Observed**: verified directly from the system graph
+- **Inferred**: a structural inference based on what the graph shows
+- **Human-Confirmed**: context you added that informed the finding
+
+Agentday never marks a feature as present if the graph does not show it.
+
+## Where findings appear
+
+Audit flags appear in two places:
+
+1. The project-level **Audit Scorecard** tab, with all findings listed
+2. The **Audit Flag Card** in the [Node Inspector](/map/node-inspector) on the specific step that triggered the rule
+
+## Related pages
+
+- [Audit rules](/audits/audit-rules)
+- [Copy Fix for AI Agent](/audits/copy-fix-for-ai-agent)

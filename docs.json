@@ -2,37 +2,130 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "version": 2,
-  "name": "Mintlify Starter Kit",
+  "name": "Agentday",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#6366F1",
+    "light": "#818CF8",
+    "dark": "#4F46E5"
   },
   "favicon": "/favicon.svg",
   "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
     "global": {
       "anchors": [
         {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
+          "anchor": "Example project",
+          "icon": "arrow-up-right-from-square",
+          "href": "https://agentday.app/pauloski10/qualify-and-follow-up-with-leads"
         },
         {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
+          "anchor": "Changelog",
+          "href": "https://agentday.app/changelog",
           "icon": "newspaper"
         }
       ]
-    }
+    },
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "index",
+              "quickstart",
+              "concepts"
+            ]
+          },
+          {
+            "group": "Importing",
+            "pages": [
+              "importing/overview",
+              "importing/n8n",
+              "importing/make",
+              "importing/zapier",
+              "importing/github-gitlab"
+            ]
+          },
+          {
+            "group": "The System Map",
+            "pages": [
+              "map/reading-the-map",
+              "map/business-vs-technical-view",
+              "map/node-inspector"
+            ]
+          },
+          {
+            "group": "AI Documentation",
+            "pages": [
+              "ai/overview",
+              "ai/reviewing-drafts",
+              "ai/runbook-and-copy-for-ai-agent"
+            ]
+          },
+          {
+            "group": "Reliability & Security Audits",
+            "pages": [
+              "audits/overview",
+              "audits/audit-rules",
+              "audits/copy-fix-for-ai-agent"
+            ]
+          },
+          {
+            "group": "Publishing & Sharing",
+            "pages": [
+              "sharing/publishing",
+              "sharing/private-walkthroughs",
+              "sharing/public-profile",
+              "sharing/exports"
+            ]
+          },
+          {
+            "group": "Teams & Workspaces",
+            "pages": [
+              "teams/workspaces",
+              "teams/seats-and-viewers",
+              "teams/live-sync"
+            ]
+          },
+          {
+            "group": "Security",
+            "pages": [
+              "security/overview",
+              "security/what-we-store"
+            ]
+          },
+          {
+            "group": "Plans",
+            "pages": [
+              "plans/overview",
+              "plans/for-agencies"
+            ]
+          },
+          {
+            "group": "Troubleshooting",
+            "pages": [
+              "troubleshooting/overview"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Use Cases",
+        "groups": [
+          {
+            "group": "Use Cases",
+            "pages": [
+              "use-cases/client-walkthroughs",
+              "use-cases/proof-of-work",
+              "use-cases/system-memory",
+              "use-cases/every-stack",
+              "use-cases/team-onboarding",
+              "use-cases/pre-sales"
+            ]
+          }
+        ]
+      }
+    ]
   },
   "logo": {
     "light": "/logo/light.svg",
@@ -42,13 +135,13 @@
     "links": [
       {
         "label": "Support",
-        "href": "mailto:support@mintlify.com"
+        "href": "mailto:hello@agentday.app"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "label": "Get started free",
+      "href": "https://agentday.app/signup"
     }
   },
   "contextual": {
@@ -65,9 +158,47 @@
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
+      "x": "https://x.com/AgentdayHQ"
+    },
+    "links": [
+      {
+        "header": "Product",
+        "items": [
+          {
+            "label": "How it works",
+            "href": "https://agentday.app/"
+          },
+          {
+            "label": "Pricing",
+            "href": "https://agentday.app/pricing"
+          },
+          {
+            "label": "Security",
+            "href": "https://agentday.app/security"
+          },
+          {
+            "label": "For Agencies",
+            "href": "https://agentday.app/for-agencies"
+          }
+        ]
+      },
+      {
+        "header": "Resources",
+        "items": [
+          {
+            "label": "Example project",
+            "href": "https://agentday.app/pauloski10/qualify-and-follow-up-with-leads"
+          },
+          {
+            "label": "Changelog",
+            "href": "https://agentday.app/changelog"
+          },
+          {
+            "label": "Secret Scrubber",
+            "href": "https://agentday.app/tools/json-secret-scrubber"
+          }
+        ]
+      }
+    ]
   }
 }

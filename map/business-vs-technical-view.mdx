@@ -1,0 +1,26 @@
+---
+title: "Business vs Technical View"
+description: "Switch between a plain-language view for stakeholders and a full-detail view for engineers."
+---
+
+Every Agentday map has two views. Switch between them using the toggle at the top of the canvas.
+
+## Business view
+
+Business view describes each step in plain language. It is designed for clients, stakeholders, and anyone who needs to understand what a system does without reading workflow internals.
+
+- Steps are labelled with what they do, not their technical node type
+- Pure plumbing steps (data transforms, formatters) are folded away to reduce noise
+- Good for walkthroughs, client handoffs, and stakeholder reviews
+
+## Technical view
+
+Technical view shows every step exactly as imported, using the original node names and types from n8n, Make, or Zapier.
+
+- Every node is visible, including internal plumbing
+- Node types match what you see in your workflow editor
+- Use this for debugging, auditing, or when you need full detail
+
+<Tip>
+  If something looks wrong or missing on the map, switch to Technical view. It shows each step exactly as imported and nothing is hidden.
+</Tip>

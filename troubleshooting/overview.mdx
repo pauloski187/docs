@@ -1,0 +1,46 @@
+---
+title: "Troubleshooting"
+description: "Common issues and how to resolve them."
+---
+
+<AccordionGroup>
+  <Accordion title="AI generation failed. Your credit was not used.">
+    The AI provider was busy, or the draft did not pass the automatic quality checks. Your credit was returned and your import is saved.
+
+    Wait a minute and click **Regenerate** to try again. If the problem persists, contact [hello@agentday.app](mailto:hello@agentday.app).
+  </Accordion>
+
+  <Accordion title="My file was rejected.">
+    Check that you exported the right format for your tool:
+
+    - **n8n**: a workflow `.json` file
+    - **Make**: a Scenario Blueprint JSON
+    - **Zapier**: a Zap export or `zapfile.json` from an account export
+
+    Also check that the workflow fits your plan's step limit (50 nodes on Free, 150 on Team Pro, unlimited on Agency).
+
+    See [Importing](/importing/overview) for step-by-step export instructions for each tool.
+  </Accordion>
+
+  <Accordion title="Something looks wrong on my map.">
+    Switch to **Technical view**. It shows each step exactly as imported, with nothing hidden or folded. The map reflects the workflow as it was at import time.
+
+    If the workflow changed after the last import, re-import to update the map.
+  </Accordion>
+
+  <Accordion title="Steps are missing from my map.">
+    Some steps are folded in Business view. Switch to Technical view to see every step.
+
+    If steps are still missing in Technical view, the node type may not be recognized yet. Contact [hello@agentday.app](mailto:hello@agentday.app) with the workflow tool and node type.
+  </Accordion>
+
+  <Accordion title="My map looks like spaghetti.">
+    Use **Fit to screen** to get an overview. Try switching between **Horizontal** and **Vertical** layout to find the cleaner orientation.
+
+    For large workflows, Business view folds away pure plumbing steps and reduces visual noise.
+  </Accordion>
+
+  <Accordion title='I see "Built with Agentday" on my published page.'>
+    The "Built with Agentday" badge is part of the Free plan. Upgrade to Team Pro or Agency to remove it from all published pages.
+  </Accordion>
+</AccordionGroup>

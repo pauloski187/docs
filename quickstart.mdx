@@ -1,47 +1,39 @@
 ---
 title: "Quickstart"
-description: "Begin with a guide on the fastest path to a successful outcome"
+description: "Map your first workflow and publish a documented system page in a few minutes."
 ---
 
-Describe how someone begins using your product. What is the first thing they need to do? Are there any prerequisites?
-
-A quickstart should take someone from zero to using your product. They'll get a quick win and a sense of what they can accomplish.
-
-## Prerequisites
-
-Before you begin, you must have:
-
-- Requirement one (for example, Node.js 18+, a free account, an API key)
-- Requirement two (for example, a compatible device, a compatible browser, a compatible operating system)
-
-## Get started
-
 <Steps>
-  <Step title="Install">
-    Describe how to install your product or sign up.
+  <Step title="Sign up">
+    Go to [agentday.app/signup](https://agentday.app/signup) and sign in with Google or GitHub. Choose your username — it becomes the address of your public profile at `agentday.app/username`.
 
-    ```bash inline
-    npm install your-package
-    ```
+    No password is created or stored.
   </Step>
-  <Step title="Configure">
-    Describe any setup or configuration needed before first use.
-
-    ```bash inline
-    your-cli init
-    ```
+  <Step title="Create a project">
+    Click **New project** and choose where your workflow comes from: n8n, Make, or Zapier. You can also start a project manually.
   </Step>
-  <Step title="Run it">
-    Show the first thing a user does to see it working.
+  <Step title="Upload or paste your export file">
+    Drop your export file or paste its contents. Agentday shows you the map before anything is saved.
 
-    ```bash inline
-    your-cli start
-    ```
+    Secrets are stripped on the server before saving. No project is created until you confirm the import. See [Security](/security/overview) for exactly what happens.
+  </Step>
+  <Step title="Review the visual map">
+    Explore the system map. Use **Business view** for a plain-language walkthrough or **Technical view** to see every step as imported. Select any step to open the Node Inspector.
+
+    See [Reading the map](/map/reading-the-map) for a full guide.
+  </Step>
+  <Step title="Generate and review the AI draft">
+    Click **Generate AI draft** to get plain-English summaries for every step, a project overview, and documentation. One draft uses one AI credit.
+
+    The draft is private to you. Accept or dismiss each part before anything is published. See [AI Documentation](/ai/overview).
+  </Step>
+  <Step title="Publish and share">
+    When you are happy with the project, click **Publish**. The project gets a public page at `agentday.app/username/project-name` and appears on your public profile.
+
+    See [Publishing and sharing](/sharing/publishing).
   </Step>
 </Steps>
 
-<Check>
-  Give people a way to get help. This could be a link to a support page, a chat with a customer support agent, or a forum for your product.
-
-  Example: Need help? Reach out to us at [support@yourcompany.com](mailto:support@yourcompany.com).
-</Check>
+<Tip>
+  Want to see the result before you import your own workflow? Open the [example project](https://agentday.app/pauloski10/qualify-and-follow-up-with-leads) to see a live Agentday map.
+</Tip>
